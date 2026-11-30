@@ -27,7 +27,9 @@ Requirements: llama.cpp with pull requests #32694 (looped models) and #32704 (lo
 
 Model: `ggml-org/TML-d24-varloop-research-GGUF`, IQ4_NL. Pass count: `--override-kv inkling2_loop.loop.count=int:N`.
 
-## The tasks (repo: pratimachainani/tokeniser-tax)
+## The tasks
+
+The agent works on [github.com/pratimachainani/tokeniser-tax](https://github.com/pratimachainani/tokeniser-tax), the kit from my sovereign AI video.
 
 | Task | Level | Job |
 |---|---|---|
