@@ -1,0 +1,100 @@
+[{"stream_name":"stderr","time":11.989894055,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.989977869,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.989990766,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.989995519,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.686796356,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.68683851,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.686844031,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.686847567000001,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.176025895,"data":"index, name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":14.176070242,"data":"0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":14.176075427,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":14.17607922,"data":"\n"}
+,{"stream_name":"stdout","time":14.176082888,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":14.176086528999999,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":14.176090092,"data":"/dev/loop2       20G  148K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":14.176093963,"data":"\n"}
+,{"stream_name":"stdout","time":14.17609756,"data":"OK: 2 GPUs\n"}
+,{"stream_name":"stderr","time":14.242727809,"data":"Cloning into 'llama.cpp'...\n"}
+,{"stream_name":"stderr","time":14.44504196,"data":"Cloning into 'llama.cpp'...\n"}
+,{"stream_name":"stderr","time":14.445075566,"data":"\n"}
+,{"stream_name":"stderr","time":14.445080209,"data":"Cloning into 'llama.cpp'...\n"}
+,{"stream_name":"stdout","time":22.986954145,"data":"commit 6d8a888 | #32694: True | #32704: True\n"}
+,{"stream_name":"stdout","time":101.355591506,"data":"libcuda candidates: ['/usr/local/nvidia/lib64/libcuda.so.1', '/root/.julia/artifacts/5bf47e8b1f0daf3dafb58ff7f319899fecdd4372/lib/libcuda.so.1', '/root/.julia/artifacts/5bf47e8b1f0daf3dafb58ff7f319899fecdd4372/lib/libcuda.so', '/root/.julia/artifacts/5bf47e8b1f0daf3dafb58ff7f319899fecdd4372/lib/libcuda.so.610.57.04', '/root/.julia/artifacts/2c8e4324b86fc70a7c041ce8dc72b5f9b41a7a98/lib/libcuda.so.1', '/root/.julia/artifacts/2c8e4324b86fc70a7c041ce8dc72b5f9b41a7a98/lib/libcuda.so.610.43.02']\n"}
+,{"stream_name":"stdout","time":101.355639106,"data":"using: /tmp/cudalink/libcuda.so\n"}
+,{"stream_name":"stdout","time":2303.75079121,"data":"build exit code 0 | minutes 38.2\n"}
+,{"stream_name":"stderr","time":2309.718952945,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":2309.71898621,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.718993825,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.718999713,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.921624518,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":2309.921712787,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.921721018,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.921724867,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.92172884,"data":"\n"}
+,{"stream_name":"stderr","time":2309.92173235,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":2309.921736204,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.921740251,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.921744065,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2310.951999746,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":2310.952025438,"data":"\n"}
+,{"stream_name":"stderr","time":2310.952029726,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":2311.085866611,"data":"['TML-d24-varloop-research-IQ4_NL.gguf']\n"}
+,{"stream_name":"stdout","time":2399.472802237,"data":"model: /tmp/models/TML-d24-varloop-research-IQ4_NL.gguf | minutes 1.5\n"}
+,{"stream_name":"stderr","time":2399.514372969,"data":"Cloning into '/tmp/tokeniser-tax'...\n"}
+,{"stream_name":"stderr","time":2399.716773401,"data":"Cloning into '/tmp/tokeniser-tax'...\n"}
+,{"stream_name":"stderr","time":2399.716856656,"data":"\n"}
+,{"stream_name":"stderr","time":2399.716864266,"data":"Cloning into '/tmp/tokeniser-tax'...\n"}
+,{"stream_name":"stdout","time":2400.150779021,"data":"tasks: ['T1 easy', 'T2 easy-medium', 'T3 medium', 'T4 hard', 'T5 hard']\n"}
+,{"stream_name":"stdout","time":2480.432811437,"data":"smoke: loaded True\n"}
+,{"stream_name":"stdout","time":2487.728395173,"data":"turn 1 finish=tool_calls\n"}
+,{"stream_name":"stdout","time":2487.72843401,"data":"  raw: {\"role\": \"assistant\", \"content\": \"\", \"reasoning_content\": \"Let me explore the repo.\", \"tool_calls\": [{\"type\": \"function\", \"function\": {\"name\": \"bash\", \"arguments\": \"{\\\"command\\\":\\\"ls /work/repo; cat /work/repo/README* 2\u003e/dev/null | head -50\\\"}\"}, \"id\": \"2AZBsdOUGdPntP7lY0mg90N660SFyrX1\"}]}\n"}
+,{"stream_name":"stdout","time":2487.728464115,"data":"  ran: ls /work/repo; cat /work/repo/README* 2\u003e/dev/null | head -50 -\u003e config | corpus | harness | LICENSE | README.md | requirements.txt | results | RUNBOOK.md | # tokeniser-tax |  | How many more tokens does the same meaning cost in an Ind\n"}
+,{"stream_name":"stdout","time":2487.728487783,"data":"turn 2 finish=tool_calls\n"}
+,{"stream_name":"stdout","time":2487.728492427,"data":"  raw: {\"role\": \"assistant\", \"content\": \"\", \"reasoning_content\": \"Let me explore the repo structure.\", \"tool_calls\": [{\"type\": \"function\", \"function\": {\"name\": \"bash\", \"arguments\": \"{\\\"command\\\":\\\"cd /work/repo \u0026\u0026 ls -R | head -100 \u0026\u0026 cat RUNBOOK.md\\\"}\"}, \"id\": \"42vmfaTfyuFtTef09cklvwndtguAtg5D\"}]}\n"}
+,{"stream_name":"stdout","time":2487.728520656,"data":"  ran: cd /work/repo \u0026\u0026 ls -R | head -100 \u0026\u0026 cat RUNBOOK.md -\u003e .: | config | corpus | harness | LICENSE | README.md | requirements.txt | results | RUNBOOK.md |  | ./config: | models.json |  | ./corpus: | hero_sentences.json |  | ./harness: | commo\n"}
+,{"stream_name":"stdout","time":2487.728524364,"data":"turn 3 finish=tool_calls\n"}
+,{"stream_name":"stdout","time":2487.728526788,"data":"  raw: {\"role\": \"assistant\", \"content\": \"\", \"reasoning_content\": \"Let me look at the harness code to understand how languages are defined.\", \"tool_calls\": [{\"type\": \"function\", \"function\": {\"name\": \"bash\", \"arguments\": \"{\\\"command\\\":\\\"cd /work/repo \u0026\u0026 cat harness/common.py\\\"}\"}, \"id\": \"O0xqJfqT4aieS1l2uk2kZanYOMtLDefa\"}]}\n"}
+,{"stream_name":"stdout","time":2487.728530505,"data":"  ran: cd /work/repo \u0026\u0026 cat harness/common.py -\u003e \"\"\"Shared bits: paths, languages, config, API client, usage parsing.\"\"\" | import json | import os | import pathlib | import sys |  | KIT = pathlib.Path(__file__).\n"}
+,{"stream_name":"stdout","time":2487.728533704,"data":"turn 4 finish=tool_calls\n"}
+,{"stream_name":"stdout","time":2487.728549273,"data":"  raw: {\"role\": \"assistant\", \"content\": \"\", \"tool_calls\": [{\"type\": \"function\", \"function\": {\"name\": \"bash\", \"arguments\": \"{\\\"command\\\":\\\"cd /work/repo \u0026\u0026 sed -n '20,80p' harness/common.py\\\"}\"}, \"id\": \"31lvq1nE5CBaJVK6LJOBGHlU7ltyo91s\"}]}\n"}
+,{"stream_name":"stdout","time":2487.72855731,"data":"  ran: cd /work/repo \u0026\u0026 sed -n '20,80p' harness/common.py -\u003e         sys.exit(\"Found .env but python-dotenv is missing. Run: pip install -r requirements.txt\") |  | # Display order on screen. FLORES_LANGS have 100 pa\n"}
+,{"stream_name":"stdout","time":2492.58175356,"data":"SMOKE TEST PASSED: commands run = 4\n"}
+,{"stream_name":"stdout","time":2502.800367234,"data":"passes=1 loaded=True\n"}
+,{"stream_name":"stdout","time":2738.017767478,"data":"  T1 (easy): fail | turns=25 tokens=7065 s=234.4 stop=max_turns cmds=24 trims=0\n"}
+,{"stream_name":"stdout","time":3018.893462405,"data":"  T2 (easy-medium): fail | turns=25 tokens=15067 s=280.7 stop=max_turns cmds=24 trims=0\n"}
+,{"stream_name":"stdout","time":3373.088667879,"data":"  T3 (medium): fail | turns=25 tokens=11467 s=354.0 stop=max_turns cmds=25 trims=0\n"}
+,{"stream_name":"stdout","time":3631.695725845,"data":"  T4 (hard): fail | turns=25 tokens=1819 s=258.3 stop=max_turns cmds=25 trims=0\n"}
+,{"stream_name":"stdout","time":3855.896357086,"data":"  T5 (hard): fail | turns=25 tokens=6949 s=224.1 stop=max_turns cmds=25 trims=0\n"}
+,{"stream_name":"stdout","time":3935.98461508,"data":"passes=3 loaded=True\n"}
+,{"stream_name":"stdout","time":4628.23053604,"data":"  T1 (easy): fail | turns=25 tokens=1877 s=691.0 stop=max_turns cmds=25 trims=0\n"}
+,{"stream_name":"stdout","time":4809.920864753,"data":"  T2 (easy-medium): PASS | turns=6 tokens=2349 s=181.6 stop=done cmds=5 trims=0\n"}
+,{"stream_name":"stdout","time":5721.413429311,"data":"  T3 (medium): PASS | turns=25 tokens=6849 s=911.3 stop=max_turns cmds=25 trims=0\n"}
+,{"stream_name":"stdout","time":7240.518702026,"data":"  T4 (hard): fail | turns=25 tokens=15149 s=1518.8 stop=max_turns cmds=25 trims=0\n"}
+,{"stream_name":"stdout","time":7689.97997833,"data":"  T5 (hard): PASS | turns=20 tokens=4824 s=449.3 stop=done cmds=19 trims=0\n"}
+,{"stream_name":"stdout","time":7740.082027134,"data":"passes=5 loaded=True\n"}
+,{"stream_name":"stdout","time":8820.915461472,"data":"  T1 (easy): fail | turns=25 tokens=1926 s=1080.3 stop=max_turns cmds=25 trims=0\n"}
+,{"stream_name":"stdout","time":10460.681543444,"data":"  T2 (easy-medium): PASS | turns=17 tokens=11293 s=1639.8 stop=time cmds=17 trims=0\n"}
+,{"stream_name":"stdout","time":12133.160649361,"data":"  T3 (medium): PASS | turns=21 tokens=9509 s=1672.2 stop=time cmds=21 trims=0\n"}
+,{"stream_name":"stdout","time":13728.823996537,"data":"  T4 (hard): fail | turns=22 tokens=9894 s=1595.4 stop=time cmds=22 trims=0\n"}
+,{"stream_name":"stdout","time":14450.729625069,"data":"  T5 (hard): PASS | turns=18 tokens=4260 s=721.8 stop=done cmds=17 trims=0\n"}
+,{"stream_name":"stdout","time":14455.552133412,"data":"DONE\n"}
+,{"stream_name":"stdout","time":14455.572316653,"data":"task  level        1 pass        3 passes      5 passes\n"}
+,{"stream_name":"stdout","time":14455.572348051,"data":"T1    easy         fail   234s    fail   691s    fail  1080s \n"}
+,{"stream_name":"stdout","time":14455.572355051,"data":"T2    easy-medium  fail   281s    PASS   182s    PASS  1640s \n"}
+,{"stream_name":"stdout","time":14455.572360341,"data":"T3    medium       fail   354s    PASS   911s    PASS  1672s \n"}
+,{"stream_name":"stdout","time":14455.572365289,"data":"T4    hard         fail   258s    fail  1519s    fail  1595s \n"}
+,{"stream_name":"stdout","time":14455.572370212,"data":"T5    hard         fail   224s    PASS   449s    PASS   722s \n"}
+,{"stream_name":"stdout","time":14455.572374564,"data":"passes=1: solved 0/5\n"}
+,{"stream_name":"stdout","time":14455.572379259,"data":"passes=3: solved 3/5\n"}
+,{"stream_name":"stdout","time":14455.572383934,"data":"passes=5: solved 3/5\n"}
+,{"stream_name":"stdout","time":14455.572388536,"data":"Download the whole /kaggle/working/agent folder from the Output panel.\n"}
+,{"stream_name":"stderr","time":14462.209606004,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":14462.209692749,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":14462.688211121,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":14462.688250695,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":14466.338921144,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":14466.42409487,"data":"[NbConvertApp] Writing 58449 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":14468.970804638,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":14470.263877231,"data":"[NbConvertApp] Writing 372133 bytes to __results__.html\n"}
+]

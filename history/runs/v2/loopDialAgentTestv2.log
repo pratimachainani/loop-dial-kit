@@ -1,0 +1,104 @@
+[{"stream_name":"stderr","time":7.872197051,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.872269201,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.872711039,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.87273328,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.48699641,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.487031688,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.487035565,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.487038823,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.665518456000001,"data":"index, name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":9.665547822,"data":"0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":9.665553391,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":9.665557108,"data":"\n"}
+,{"stream_name":"stdout","time":9.66556068,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":9.665564803,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":9.665568839,"data":"/dev/loop2       20G  144K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":9.665572989,"data":"\n"}
+,{"stream_name":"stdout","time":9.665576304,"data":"OK: 2 GPUs\n"}
+,{"stream_name":"stderr","time":9.701401656,"data":"Cloning into 'llama.cpp'...\n"}
+,{"stream_name":"stderr","time":9.904105413,"data":"Cloning into 'llama.cpp'...\n"}
+,{"stream_name":"stderr","time":9.904135373999999,"data":"\n"}
+,{"stream_name":"stderr","time":9.904139064,"data":"Cloning into 'llama.cpp'...\n"}
+,{"stream_name":"stderr","time":18.216091156,"data":"Updating files:  96% (4651/4813)\rUpdating files:  97% (4669/4813)\rUpdating files:  98% (4717/4813)\rUpdating files:  99% (4765/4813)\rUpdating files: 100% (4813/4813)\rUpdating files: 100% (4813/4813), done.\n"}
+,{"stream_name":"stderr","time":18.379639428,"data":"Updating files:  96% (4651/4813)\rUpdating files:  97% (4669/4813)\rUpdating files:  98% (4717/4813)\rUpdating files:  99% (4765/4813)\rUpdating files: 100% (4813/4813)\rUpdating files: 100% (4813/4813), done.\n"}
+,{"stream_name":"stderr","time":18.379699597,"data":"\n"}
+,{"stream_name":"stderr","time":18.379706079,"data":"Updating files:  96% (4651/4813)\rUpdating files:  97% (4669/4813)\rUpdating files:  98% (4717/4813)\rUpdating files:  99% (4765/4813)\rUpdating files: 100% (4813/4813)\rUpdating files: 100% (4813/4813), done.\n"}
+,{"stream_name":"stdout","time":18.444539239,"data":"commit a386950 | #32694: True | #32704: True\n"}
+,{"stream_name":"stdout","time":52.096617924,"data":"libcuda candidates: ['/usr/local/nvidia/lib64/libcuda.so.1', '/root/.julia/artifacts/5bf47e8b1f0daf3dafb58ff7f319899fecdd4372/lib/libcuda.so.1', '/root/.julia/artifacts/5bf47e8b1f0daf3dafb58ff7f319899fecdd4372/lib/libcuda.so', '/root/.julia/artifacts/5bf47e8b1f0daf3dafb58ff7f319899fecdd4372/lib/libcuda.so.610.57.04', '/root/.julia/artifacts/2c8e4324b86fc70a7c041ce8dc72b5f9b41a7a98/lib/libcuda.so.1', '/root/.julia/artifacts/2c8e4324b86fc70a7c041ce8dc72b5f9b41a7a98/lib/libcuda.so.610.43.02']\n"}
+,{"stream_name":"stdout","time":52.096652838,"data":"using: /tmp/cudalink/libcuda.so\n"}
+,{"stream_name":"stdout","time":2305.545891581,"data":"build exit code 0 | minutes 38.3\n"}
+,{"stream_name":"stderr","time":2309.677317424,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":2309.677346116,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.677351283,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.677355137,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.879944817,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":2309.879996829,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.880002732,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.880007401,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.880011893,"data":"\n"}
+,{"stream_name":"stderr","time":2309.880015606,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":2309.880019613,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.880023819,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2309.880027616,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2310.749988099,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":2310.750014436,"data":"\n"}
+,{"stream_name":"stderr","time":2310.750018919,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":2310.870423221,"data":"['TML-d24-varloop-research-IQ4_NL.gguf']\n"}
+,{"stream_name":"stdout","time":2380.120575727,"data":"model: /tmp/models/TML-d24-varloop-research-IQ4_NL.gguf | minutes 1.2\n"}
+,{"stream_name":"stderr","time":2394.559292399,"data":"Cloning into '/tmp/tokeniser-tax'...\n"}
+,{"stream_name":"stderr","time":2394.761751204,"data":"Cloning into '/tmp/tokeniser-tax'...\n"}
+,{"stream_name":"stderr","time":2394.761787884,"data":"\n"}
+,{"stream_name":"stderr","time":2394.761795314,"data":"Cloning into '/tmp/tokeniser-tax'...\n"}
+,{"stream_name":"stdout","time":2395.070734922,"data":"tasks: ['T1 easy', 'T2 easy-medium', 'T3 medium', 'T4 hard', 'T5 hard']\n"}
+,{"stream_name":"stdout","time":2475.354346695,"data":"smoke: loaded True\n"}
+,{"stream_name":"stdout","time":2482.572908988,"data":"turn 1 finish=tool_calls\n"}
+,{"stream_name":"stdout","time":2482.572966288,"data":"  raw: {\"role\": \"assistant\", \"content\": \"\", \"reasoning_content\": \"Let me explore the repo.\", \"tool_calls\": [{\"type\": \"function\", \"function\": {\"name\": \"bash\", \"arguments\": \"{\\\"command\\\":\\\"ls /work/repo; cat /work/repo/README* 2\u003e/dev/null | head -50\\\"}\"}, \"id\": \"wHfXXygLL2IRtE17sY9pT51oJLUvFFJc\"}]}\n"}
+,{"stream_name":"stdout","time":2482.573012369,"data":"  ran: ls /work/repo; cat /work/repo/README* 2\u003e/dev/null | head -50 -\u003e config | corpus | harness | LICENSE | README.md | requirements.txt | results | RUNBOOK.md | # tokeniser-tax |  | How many more tokens does the same meaning cost in an Ind\n"}
+,{"stream_name":"stdout","time":2482.573017934,"data":"turn 2 finish=tool_calls\n"}
+,{"stream_name":"stdout","time":2482.573021781,"data":"  raw: {\"role\": \"assistant\", \"content\": \"\", \"reasoning_content\": \"Let me explore the repo structure to understand how languages are defined.\", \"tool_calls\": [{\"type\": \"function\", \"function\": {\"name\": \"bash\", \"arguments\": \"{\\\"command\\\":\\\"find /work/repo -type f | grep -v node_modules | sort\\\"}\"}, \"id\": \"f6yPok3qz3JRTz1zKxN7uFOPGvxjhIqT\"}]}\n"}
+,{"stream_name":"stdout","time":2482.573027494,"data":"  ran: find /work/repo -type f | grep -v node_modules | sort -\u003e /work/repo/config/models.json | /work/repo/corpus/hero_sentences.json | /work/repo/.env.example | /work/repo/.gitignore | /work/repo/harness/common.py | /work/r\n"}
+,{"stream_name":"stdout","time":2482.573031827,"data":"turn 3 finish=tool_calls\n"}
+,{"stream_name":"stdout","time":2482.57303533,"data":"  raw: {\"role\": \"assistant\", \"content\": \"\", \"tool_calls\": [{\"type\": \"function\", \"function\": {\"name\": \"bash\", \"arguments\": \"{\\\"command\\\":\\\"cat /work/repo/harness/common.py\\\"}\"}, \"id\": \"MNIGXe4BGW1vqH4JauZxMBYZ2aqk53yw\"}]}\n"}
+,{"stream_name":"stdout","time":2482.573040505,"data":"  ran: cat /work/repo/harness/common.py -\u003e \"\"\"Shared bits: paths, languages, config, API client, usage parsing.\"\"\" | import json | import os | import pathlib | import sys |  | KIT = pathlib.Path(__file__).\n"}
+,{"stream_name":"stdout","time":2482.573045187,"data":"turn 4 finish=tool_calls\n"}
+,{"stream_name":"stdout","time":2482.573048881,"data":"  raw: {\"role\": \"assistant\", \"content\": \"\", \"tool_calls\": [{\"type\": \"function\", \"function\": {\"name\": \"bash\", \"arguments\": \"{\\\"command\\\":\\\"cat /work/repo/harness/summarise.py\\\"}\"}, \"id\": \"Nz6ik7Xmkc3bWL2S90A08ly3JTW1wsQe\"}]}\n"}
+,{"stream_name":"stdout","time":2482.573056916,"data":"  ran: cat /work/repo/harness/summarise.py -\u003e #!/usr/bin/env python3 | \"\"\"Turn a run into summary.md, matrix.csv and script_numbers.json. No API calls. |  | The tokeniser tax of a language on a model = \n"}
+,{"stream_name":"stdout","time":2487.406670851,"data":"SMOKE TEST PASSED: commands run = 4\n"}
+,{"stream_name":"stdout","time":2497.625965564,"data":"passes=1 loaded=True\n"}
+,{"stream_name":"stdout","time":2534.161524677,"data":"  T1 (easy): fail | turns=14 tokens=944 s=36.2 stop=api_error: HTTP Error 400: Bad Request cmds=14\n"}
+,{"stream_name":"stdout","time":2814.940689547,"data":"  T2 (easy-medium): fail | turns=19 tokens=14985 s=280.6 stop=api_error: HTTP Error 500: Internal Server Error cmds=19\n"}
+,{"stream_name":"stdout","time":2860.218419598,"data":"  T3 (medium): fail | turns=14 tokens=1369 s=45.1 stop=api_error: HTTP Error 400: Bad Request cmds=14\n"}
+,{"stream_name":"stdout","time":2900.614760066,"data":"  T4 (hard): fail | turns=14 tokens=1067 s=40.1 stop=api_error: HTTP Error 400: Bad Request cmds=14\n"}
+,{"stream_name":"stdout","time":2938.153519529,"data":"  T5 (hard): fail | turns=13 tokens=954 s=37.4 stop=api_error: HTTP Error 400: Bad Request cmds=13\n"}
+,{"stream_name":"stdout","time":2998.193280867,"data":"passes=3 loaded=True\n"}
+,{"stream_name":"stdout","time":3156.952178972,"data":"  T1 (easy): fail | turns=16 tokens=978 s=158.4 stop=api_error: HTTP Error 400: Bad Request cmds=16\n"}
+,{"stream_name":"stdout","time":3596.717766076,"data":"  T2 (easy-medium): PASS | turns=14 tokens=4592 s=439.6 stop=done cmds=13\n"}
+,{"stream_name":"stdout","time":3913.243612066,"data":"  T3 (medium): fail | turns=13 tokens=2588 s=316.4 stop=api_error: HTTP Error 400: Bad Request cmds=13\n"}
+,{"stream_name":"stdout","time":4130.155757875,"data":"  T4 (hard): fail | turns=15 tokens=1562 s=216.6 stop=api_error: HTTP Error 400: Bad Request cmds=14\n"}
+,{"stream_name":"stdout","time":4323.396649125,"data":"  T5 (hard): fail | turns=13 tokens=1394 s=193.1 stop=api_error: HTTP Error 400: Bad Request cmds=13\n"}
+,{"stream_name":"stdout","time":4363.557190966,"data":"passes=5 loaded=True\n"}
+,{"stream_name":"stdout","time":4597.03314597,"data":"  T1 (easy): fail | turns=15 tokens=762 s=233.1 stop=api_error: HTTP Error 400: Bad Request cmds=15\n"}
+,{"stream_name":"stdout","time":6106.781081359,"data":"  T2 (easy-medium): PASS | turns=17 tokens=8885 s=1509.6 stop=time cmds=17\n"}
+,{"stream_name":"stdout","time":7644.391212221,"data":"  T3 (medium): fail | turns=21 tokens=7885 s=1537.5 stop=time cmds=13\n"}
+,{"stream_name":"stdout","time":7990.138105279,"data":"  T4 (hard): fail | turns=14 tokens=1403 s=345.5 stop=api_error: HTTP Error 400: Bad Request cmds=14\n"}
+,{"stream_name":"stdout","time":8412.830947985,"data":"  T5 (hard): fail | turns=13 tokens=1828 s=422.5 stop=api_error: HTTP Error 400: Bad Request cmds=13\n"}
+,{"stream_name":"stdout","time":8417.696303537,"data":"DONE\n"}
+,{"stream_name":"stdout","time":8417.718660641,"data":"task  level        1 pass        3 passes      5 passes\n"}
+,{"stream_name":"stdout","time":8417.718706571,"data":"T1    easy         fail    36s    fail   158s    fail   233s \n"}
+,{"stream_name":"stdout","time":8417.718713872,"data":"T2    easy-medium  fail   281s    PASS   440s    PASS  1510s \n"}
+,{"stream_name":"stdout","time":8417.718719256,"data":"T3    medium       fail    45s    fail   316s    fail  1538s \n"}
+,{"stream_name":"stdout","time":8417.718724959,"data":"T4    hard         fail    40s    fail   217s    fail   346s \n"}
+,{"stream_name":"stdout","time":8417.718729409,"data":"T5    hard         fail    37s    fail   193s    fail   422s \n"}
+,{"stream_name":"stdout","time":8417.718734668,"data":"passes=1: solved 0/5\n"}
+,{"stream_name":"stdout","time":8417.718739044,"data":"passes=3: solved 1/5\n"}
+,{"stream_name":"stdout","time":8417.718743254,"data":"passes=5: solved 1/5\n"}
+,{"stream_name":"stdout","time":8417.718747617,"data":"Download the whole /kaggle/working/agent folder from the Output panel.\n"}
+,{"stream_name":"stderr","time":8423.494925958,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":8423.494975983,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":8423.796283422,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":8423.79630968,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":8425.890482795,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":8425.992503365,"data":"[NbConvertApp] Writing 57557 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":8428.634642519,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":8429.527615616,"data":"[NbConvertApp] Writing 369987 bytes to __results__.html\n"}
+]

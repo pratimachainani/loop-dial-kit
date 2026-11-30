@@ -1,0 +1,139 @@
+{
+ "passes": 5,
+ "task": "T2",
+ "level": "easy-medium",
+ "passed": false,
+ "note": "got='None Deva Arab Latn' err=''",
+ "turns": 25,
+ "tokens": 1532,
+ "reasoning_chars": 591,
+ "seconds": 184.9,
+ "stop": "max_turns",
+ "steps": [
+  {
+   "turn": 1,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 2,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 3,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 4,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 5,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 6,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 7,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 8,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 9,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 10,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 11,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 12,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 13,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 14,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 15,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 16,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 17,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 18,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 19,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 20,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 21,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 22,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 23,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 24,
+   "reply": "",
+   "finish": "stop"
+  },
+  {
+   "turn": 25,
+   "reply": "",
+   "finish": "stop"
+  }
+ ]
+}

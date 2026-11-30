@@ -1,0 +1,1 @@
+Who was the first Chief Minister of the Indian state of Gujarat? End your reply with a line "ANSWER: <name>".

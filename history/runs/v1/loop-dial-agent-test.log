@@ -1,0 +1,86 @@
+[{"stream_name":"stderr","time":7.491474222,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.491553235,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.491563226,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.491568213,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.086142041,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.086184645,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.086190492,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.086194944,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.247562008,"data":"index, name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":9.247601791,"data":"0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":9.247608908,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":9.247614478,"data":"\n"}
+,{"stream_name":"stdout","time":9.247618034,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":9.247622292,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":9.247626355,"data":"/dev/loop2       20G  140K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":9.247630368,"data":"\n"}
+,{"stream_name":"stdout","time":9.247633986,"data":"OK: 2 GPUs\n"}
+,{"stream_name":"stderr","time":9.279979628,"data":"Cloning into 'llama.cpp'...\n"}
+,{"stream_name":"stderr","time":9.482378175000001,"data":"Cloning into 'llama.cpp'...\n"}
+,{"stream_name":"stderr","time":9.482407562,"data":"\n"}
+,{"stream_name":"stderr","time":9.482412554,"data":"Cloning into 'llama.cpp'...\n"}
+,{"stream_name":"stdout","time":17.568646737999998,"data":"commit 15fcfc7 | #32694: True | #32704: True\n"}
+,{"stream_name":"stdout","time":51.86855967,"data":"libcuda candidates: ['/usr/local/nvidia/lib64/libcuda.so.1', '/root/.julia/artifacts/5bf47e8b1f0daf3dafb58ff7f319899fecdd4372/lib/libcuda.so.1', '/root/.julia/artifacts/5bf47e8b1f0daf3dafb58ff7f319899fecdd4372/lib/libcuda.so', '/root/.julia/artifacts/5bf47e8b1f0daf3dafb58ff7f319899fecdd4372/lib/libcuda.so.610.57.04', '/root/.julia/artifacts/2c8e4324b86fc70a7c041ce8dc72b5f9b41a7a98/lib/libcuda.so.1', '/root/.julia/artifacts/2c8e4324b86fc70a7c041ce8dc72b5f9b41a7a98/lib/libcuda.so.610.43.02']\n"}
+,{"stream_name":"stdout","time":51.868613819,"data":"using: /tmp/cudalink/libcuda.so\n"}
+,{"stream_name":"stdout","time":2230.597792815,"data":"build exit code 0 | minutes 37.0\n"}
+,{"stream_name":"stderr","time":2234.877640096,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":2234.877668387,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2234.877674409,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2234.877679036,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2235.080536358,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":2235.080608374,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2235.080626855,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2235.080630922,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2235.080636425,"data":"\n"}
+,{"stream_name":"stderr","time":2235.080642999,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":2235.080645571,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2235.080647986,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2235.080650346,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":2235.919000318,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":2235.919036061,"data":"\n"}
+,{"stream_name":"stderr","time":2235.919041665,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":2236.059776549,"data":"['TML-d24-varloop-research-IQ4_NL.gguf']\n"}
+,{"stream_name":"stdout","time":2305.130636739,"data":"model: /tmp/models/TML-d24-varloop-research-IQ4_NL.gguf | minutes 1.2\n"}
+,{"stream_name":"stderr","time":2320.526031599,"data":"Cloning into '/tmp/tokeniser-tax'...\n"}
+,{"stream_name":"stderr","time":2320.728376384,"data":"Cloning into '/tmp/tokeniser-tax'...\n"}
+,{"stream_name":"stderr","time":2320.728415618,"data":"\n"}
+,{"stream_name":"stderr","time":2320.728422482,"data":"Cloning into '/tmp/tokeniser-tax'...\n"}
+,{"stream_name":"stdout","time":2321.038617519,"data":"tasks: ['T1 easy', 'T2 easy-medium', 'T3 medium', 'T4 hard', 'T5 hard']\n"}
+,{"stream_name":"stdout","time":2401.325937163,"data":"passes=1 loaded=True\n"}
+,{"stream_name":"stdout","time":2434.169100863,"data":"  T1 (easy): fail | turns=25 tokens=1671 s=32.3 stop=max_turns\n"}
+,{"stream_name":"stdout","time":2532.175474059,"data":"  T2 (easy-medium): fail | turns=25 tokens=5740 s=97.9 stop=max_turns\n"}
+,{"stream_name":"stdout","time":2568.801939417,"data":"  T3 (medium): fail | turns=25 tokens=1956 s=36.5 stop=max_turns\n"}
+,{"stream_name":"stdout","time":3060.401145805,"data":"  T4 (hard): fail | turns=25 tokens=29703 s=491.3 stop=max_turns\n"}
+,{"stream_name":"stdout","time":3156.873529638,"data":"  T5 (hard): fail | turns=25 tokens=5553 s=96.3 stop=max_turns\n"}
+,{"stream_name":"stdout","time":3247.015387769,"data":"passes=3 loaded=True\n"}
+,{"stream_name":"stdout","time":3352.50092585,"data":"  T1 (easy): fail | turns=25 tokens=1404 s=104.9 stop=max_turns\n"}
+,{"stream_name":"stdout","time":3465.794251869,"data":"  T2 (easy-medium): fail | turns=25 tokens=1556 s=113.1 stop=max_turns\n"}
+,{"stream_name":"stdout","time":3596.278830827,"data":"  T3 (medium): fail | turns=25 tokens=1808 s=130.3 stop=max_turns\n"}
+,{"stream_name":"stdout","time":3680.25560203,"data":"  T4 (hard): fail | turns=25 tokens=1053 s=83.7 stop=max_turns\n"}
+,{"stream_name":"stdout","time":3818.068241325,"data":"  T5 (hard): fail | turns=25 tokens=1786 s=137.7 stop=max_turns\n"}
+,{"stream_name":"stdout","time":3873.121012809,"data":"passes=5 loaded=True\n"}
+,{"stream_name":"stdout","time":4046.20669088,"data":"  T1 (easy): fail | turns=25 tokens=1397 s=172.5 stop=max_turns\n"}
+,{"stream_name":"stdout","time":4231.275902139,"data":"  T2 (easy-medium): fail | turns=25 tokens=1532 s=184.9 stop=max_turns\n"}
+,{"stream_name":"stdout","time":5020.902544146,"data":"  T3 (medium): fail | turns=25 tokens=5866 s=789.5 stop=max_turns\n"}
+,{"stream_name":"stdout","time":5198.130773241,"data":"  T4 (hard): fail | turns=25 tokens=1425 s=177.0 stop=max_turns\n"}
+,{"stream_name":"stdout","time":5366.519925917,"data":"  T5 (hard): fail | turns=25 tokens=1347 s=168.1 stop=max_turns\n"}
+,{"stream_name":"stdout","time":5371.193888187,"data":"DONE\n"}
+,{"stream_name":"stdout","time":5371.21109182,"data":"task  level        1 pass        3 passes      5 passes\n"}
+,{"stream_name":"stdout","time":5371.211115898,"data":"T1    easy         fail    32s    fail   105s    fail   172s \n"}
+,{"stream_name":"stdout","time":5371.211121498,"data":"T2    easy-medium  fail    98s    fail   113s    fail   185s \n"}
+,{"stream_name":"stdout","time":5371.211125794,"data":"T3    medium       fail    36s    fail   130s    fail   790s \n"}
+,{"stream_name":"stdout","time":5371.21113013,"data":"T4    hard         fail   491s    fail    84s    fail   177s \n"}
+,{"stream_name":"stdout","time":5371.211134492,"data":"T5    hard         fail    96s    fail   138s    fail   168s \n"}
+,{"stream_name":"stdout","time":5371.211138601,"data":"passes=1: solved 0/5\n"}
+,{"stream_name":"stdout","time":5371.211142832,"data":"passes=3: solved 0/5\n"}
+,{"stream_name":"stdout","time":5371.211146919,"data":"passes=5: solved 0/5\n"}
+,{"stream_name":"stdout","time":5371.211151295,"data":"Download the whole /kaggle/working/agent folder from the Output panel.\n"}
+,{"stream_name":"stderr","time":5376.98467546,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5376.984715125,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5377.305698235,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5377.305751909,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5379.307162147,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":5379.393198523,"data":"[NbConvertApp] Writing 51017 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":5381.95977924,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5382.852385799,"data":"[NbConvertApp] Writing 357961 bytes to __results__.html\n"}
+]

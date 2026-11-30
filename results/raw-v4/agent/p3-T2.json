@@ -1,0 +1,82 @@
+{
+ "passes": 3,
+ "task": "T2",
+ "level": "easy-medium",
+ "passed": true,
+ "note": "got='Deva Beng Arab Latn' err=''",
+ "turns": 6,
+ "tokens": 2349,
+ "reasoning_chars": 4011,
+ "seconds": 181.6,
+ "stop": "done",
+ "commands": 5,
+ "context_trims": 0,
+ "steps": [
+  {
+   "turn": 1,
+   "finish": "tool_calls",
+   "reply": "",
+   "raw_message": "{\"role\": \"assistant\", \"content\": \"\", \"reasoning_content\": \"Let me explore the repo.\", \"tool_calls\": [{\"type\": \"function\", \"function\": {\"name\": \"bash\", \"arguments\": \"{\\\"command\\\":\\\"ls; cat harness/summarise.py 2>/dev/null | head -100\\\"}\"}, \"id\": \"o4GSt1XzMOt8dzK6E3RlRWrOcLfSQw4r\"}]}",
+   "commands": [
+    {
+     "command": "ls; cat harness/summarise.py 2>/dev/null | head -100",
+     "output": "config\ncorpus\nharness\nLICENSE\nREADME.md\nrequirements.txt\nresults\nRUNBOOK.md\n#!/usr/bin/env python3\n\"\"\"Turn a run into summary.md, matrix.csv and script_numbers.json. No API calls.\n\nThe tokeniser tax of a language on a model = tokens that model bills for the\ntext in that language / tokens it bills for the same meaning in English.\n1.0x means no tax. 3.0x means the same meaning costs three times the tokens.\n\nUsage: python harness/summarise.py runs/<run-id>\n\"\"\"\nimport csv\nimport json\nimport pathlib\nimport statistics\nimport sys\n\nsys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))\nfrom common import LANGS, slug  # noqa: E402\n\nCTX = 32_000     # context window used for the \"how much fits\" line\nLAKH = 100_000   # messages, for the rupee line\n# Pre-registered thresholds for the main claim (RUNBOOK part 0). Do not change after the run.\nCLAIM_MIN_AVG_TAX = 1.5    # the Indic average tax, across models, must be at least this\nCLAIM_MIN_SPREAD = 1.25    # worst model's Indic average / best model's Indic average must be at least this\n\n\ndef read(path):\n    rows = [json.loads(line) for line in path.read_text(encoding=\"utf-8\").splitlines() if line.strip()]\n    out = {\"input\": {}, \"hero\": {}, \"reply\": {}, \"reply_all\": {}, \"errors\": [], \n...[cut]...\n                \"Arab\": [(0x600, 0x6FF), (0x750, 0x77F), (0x8A0, 0x8FF), (0xFB50, 0xFDFF), (0xFE70, 0xFEFF)]}\n\n\ndef main_script(text):\n    \"\"\"The script most letters of the text belong to, or None.\"\"\"\n    counts = {}\n    for ch in text:\n        o = ord(ch)\n        for name, ranges in SCRIPT_RANGES.items():\n            if any(a <= o <= b for a, b in ranges):\n                counts[name] = counts.get(name, 0) + 1\n    return max(counts, key=counts.get) if counts else None\n\n\ndef x(v):\n    return \"n/a\" if v is None else f\"{v:.1f}x\"\n\n\ndef rs(v):\n    return \"n/a\" if v is None else f\"₹{v:,.0f}\"\n\n\ndef summarise(run_dir):\n    run_dir = pathlib.Path(run_dir)\n    man = json.loads((run_dir / \"manifest.json\").read_text(encoding=\"utf-8\"))\n    models = [m for m in man[\"config\"][\"models\"] if m[\"id\"] in man[\"run_models\"]]\n    langs = man[\"languages\"]                      # FLORES rows: the tax table\n    hero_langs = man.get(\"hero_languages\", langs)  # every hero row: screen story and replies\n    indic = [c for c in langs if c != \"eng_Latn\"]\n    data, warnings = {}, []\n\n    for m in models:\n        p = run_dir / \"raw\" / f\"{slug(m['id'])}.jsonl\"\n        if not p.exists():\n            warnings.append(f\"{m['label']}: no raw file\")\n            continue\n"
+    }
+   ]
+  },
+  {
+   "turn": 2,
+   "finish": "tool_calls",
+   "reply": "",
+   "raw_message": "{\"role\": \"assistant\", \"content\": \"\", \"reasoning_content\": \"Let me see the SCRIPT_RANGES definition fully.\", \"tool_calls\": [{\"type\": \"function\", \"function\": {\"name\": \"bash\", \"arguments\": \"{\\\"command\\\":\\\"grep -n \\\\\\\"SCRIPT_RANGES\\\\\\\" -B2 -A40 harness/summarise.py | head -80\\\"}\"}, \"id\": \"t6vGo8SFG4Lb5fNfMp9GLtv7lQUgtbvg\"}]}",
+   "commands": [
+    {
+     "command": "grep -n \"SCRIPT_RANGES\" -B2 -A40 harness/summarise.py | head -80",
+     "output": "59-\n60-\n61:SCRIPT_RANGES = {\"Latn\": [(0x41, 0x5A), (0x61, 0x7A)], \"Deva\": [(0x980, 0x9FF)], \"Beng\": [(0x980, 0x9FF)],\n62-                 \"Guru\": [(0xA00, 0xA7F)], \"Gujr\": [(0xA80, 0xAFF)], \"Orya\": [(0xB00, 0xB7F)],\n63-                 \"Taml\": [(0xB80, 0xBFF)], \"Telu\": [(0xC00, 0xC7F)], \"Knda\": [(0xC80, 0xCFF)],\n64-                 \"Mlym\": [(0xD00, 0xD7F)],\n65-                 \"Arab\": [(0x600, 0x6FF), (0x750, 0x77F), (0x8A0, 0x8FF), (0xFB50, 0xFDFF), (0xFE70, 0xFEFF)]}\n66-\n67-\n68-def main_script(text):\n69-    \"\"\"The script most letters of the text belong to, or None.\"\"\"\n70-    counts = {}\n71-    for ch in text:\n72-        o = ord(ch)\n73:        for name, ranges in SCRIPT_RANGES.items():\n74-            if any(a <= o <= b for a, b in ranges):\n75-                counts[name] = counts.get(name, 0) + 1\n76-    return max(counts, key=counts.get) if counts else None\n77-\n78-\n79-def x(v):\n80-    return \"n/a\" if v is None else f\"{v:.1f}x\"\n81-\n82-\n83-def rs(v):\n84-    return \"n/a\" if v is None else f\"₹{v:,.0f}\"\n85-\n86-\n87-def summarise(run_dir):\n88-    run_dir = pathlib.Path(run_dir)\n89-    man = json.loads((run_dir / \"manifest.json\").read_text(encoding=\"utf-8\"))\n90-    models = [m for m in man[\"config\"][\"models\"] if m[\"id\"] in man[\"run_models\"]]\n91-    langs = man[\"languages\"]                      # FLORES rows: the tax table\n92-    hero_langs = man.get(\"hero_languages\", langs)  # every hero row: screen story and replies\n93-    indic = [c for c in langs if c != \"eng_Latn\"]\n94-    data, warnings = {}, []\n95-\n96-    for m in models:\n97-        p = run_dir / \"raw\" / f\"{slug(m['id'])}.jsonl\"\n98-        if not p.exists():\n99-            warnings.append(f\"{m['label']}: no raw file\")\n100-            continue\n101-        d = read(p)\n102-        data[m[\"label\"]] = d\n103-        for e in d[\"errors\"]:\n104-            warnings.append(f\"{m['label']}: API error: {e[:200]}\")\n105-        if d[\"stable\"] is False:\n106-            warnings.append(f\"{m['label']}: English token count changed between two identical calls.\")\n107-        if \"eng_Latn\" not in d[\"input\"] and not man.get(\"replies_only\"):\n108-            warnings.append(f\"{m['label']}: no English baseline, so no tax for this model.\")\n109-\n110-    # Tax matrix.\n111-    tax, hero_tax, out_fert, fert, wrong, no_answer = {}, {}, {}, {}, [], []\n112-    for label, d in data.items():\n113-        en = d[\"input\"].get(\"eng_Latn\")\n"
+    }
+   ]
+  },
+  {
+   "turn": 3,
+   "finish": "tool_calls",
+   "reply": "",
+   "raw_message": "{\"role\": \"assistant\", \"content\": \"\", \"reasoning_content\": \"The bug: Deva and Beng both use (0x980, 0x9FF). Devanagari is 0x900-0x97F, Bengali is 0x980-0x9FF. So Deva should be (0x900, 0x97F). Also check other ranges:\\n\\n- Latn: 0x41-0x5A, 0x61-0x7A ok (maybe missing accented but fine).\\n- Deva: Devanagari block 0x900–0x97F.\\n- Beng: Bengali 0x980–0x9FF.\\n- Guru: Gurmukhi 0xA00–0xA7F.\\n- Gujr: Gujarati 0xA8E–0xAFF? Actually Gujarati block is 0xA8E–0xAFF (starts at 0xA8E). Commonly 0xA8E-0xAFF. The given 0xA80-0xAFF includes Gurmukhi? No, Gurmukhi is 0xA00-0xA7F. 0xA80-0xA8D is... hmm. Gujarati block: U+A8E–U+AFF. 0xA80-0xA8D might be unassigned or something. Let's check other scripts:\\n- Orya: Oriya 0xB00–0xB7F. Correct.\\n- Taml: Tamil 0xB80–0xBFF. Correct.\\n- Telu: Telugu 0xC00–0xC7F. Correct.\\n- Knda: Kannada 0xC80–0xCFF. Correct.\\n- Mlym: Malayalam 0xD00–0xD7F. Correct.\\n- Arab: Arabic 0x600–0x6FF, Arabic Supplement 0x750–0x77F, Arabic Extended-A 0x8A0–0x8FF, presentation forms. Correct.\\n\\nSo only Deva range is wrong: should be (0x900, 0x97F). Also note main_script counts a char for every matching range; with overlapping ranges, a Devanagari char would count for both Deva and Beng. Fixing Deva range fixes it.\\n\\nAlso note: max(counts, key=counts.get) — ties broken by dict order. Fine.\\n\\nLet's fix and test.\", \"tool_calls\": [{\"type\": \"function\", \"function\": {\"name\": \"bash\", \"arguments\": \"{\\\"command\\\":\\\"python3 -c \\\\\\\"\\\\nimport sys; sys.path.insert(0, 'harness')\\\\nimport summarise\\\\nprint(repr(summarise.main_script('नमस्ते दुनिया')))\\\\n\\\\\\\"\\\"}\"}, \"id\": \"g2rDQZV6zPFtHmgTKHAA3B63OPUt4eOp\"}]}",
+   "commands": [
+    {
+     "command": "python3 -c \"\nimport sys; sys.path.insert(0, 'harness')\nimport summarise\nprint(repr(summarise.main_script('नमस्ते दुनिया')))\n\"",
+     "output": "None\n"
+    }
+   ]
+  },
+  {
+   "turn": 4,
+   "finish": "tool_calls",
+   "reply": "",
+   "raw_message": "{\"role\": \"assistant\", \"content\": \"\", \"reasoning_content\": \"The issue: Deva and Beng both map to (0x980, 0x9FF). Hindi 'नमस्ते दुनिया' — Devanagari is 0x900-0x97F. Bengali is 0x980-0x9FF. So Deva range is wrong: should be (0x900, 0x97F). Bengali is (0x980, 0x9FF). Let's check other ranges:\\n\\n- Latn: 0x41-0x5A, 0x61-0x7A (ASCII letters) — fine.\\n- Deva: should be 0x900-0x97F.\\n- Beng: 0x980-0x9FF — correct.\\n- Guru: 0xA00-0xA7F — correct (Gurmukhi 0xA00-0xA7F).\\n- Gujr: 0xA80-0xAFF — correct (Gujarati 0xA80-0xAFF).\\n- Orya: 0xB00-0xB7F — correct (Oriya 0xB00-0xB7F).\\n- Taml: 0xB80-0xBFF — correct (Tamil 0xB80-0xBFF).\\n- Telu: 0xC00-0xC7F — correct (Telugu 0xC00-0xC7F).\\n- Knda: 0xC80-0xCFF — correct (Kannada 0xC80-0xCFF).\\n- Mlym: 0xD00-0xD7F — correct (Malayalam 0xD00-0xD7F).\\n- Arab: 0x600-0x6FF, 0x750-0x77F, 0x8A0-0x8FF, 0xFB50-0xFDFF, 0xFE70-0xFEFF — Arabic ranges: Arabic block 0x600-0x6FF, Arabic Supplement 0x700-0x7BF (0x750-0x77F is Arabic Presentation Forms-A? Actually 0x700-0x7BF is Arabic Supplement; 0x750-0x77F within it), Arabic Extended-A 0x8A0-0x8FF, Presentation Forms-B 0xFB50-0xFDFF, Presentation Forms-A 0xFE70-0xFEFF. Fine.\\n\\nAlso note main_script counts a char for every matching script (overlapping ranges). With Deva fixed, no overlap. But also note: a char matching multiple scripts increments counts for all; max picks one. That's fine.\\n\\nFix Deva range to (0x900, 0x97F).\", \"tool_calls\": [{\"type\": \"function\", \"function\": {\"name\": \"bash\", \"arguments\": \"{\\\"command\\\":\\\"sed -i 's/\\\\\\\"Deva\\\\\\\": \\\\\\\\[(0x980, 0x9FF)\\\\\\\\]/\\\\\\\"Deva\\\\\\\": [(0x900, 0x97F)]/' harness/summarise.py && sed -n '61,65p' harness/summarise.py\\\"}\"}, \"id\": \"gUIws17hxukwuB6VEFJ4zts95D1XHXQ0\"}]}",
+   "commands": [
+    {
+     "command": "sed -i 's/\"Deva\": \\[(0x980, 0x9FF)\\]/\"Deva\": [(0x900, 0x97F)]/' harness/summarise.py && sed -n '61,65p' harness/summarise.py",
+     "output": "SCRIPT_RANGES = {\"Latn\": [(0x41, 0x5A), (0x61, 0x7A)], \"Deva\": [(0x900, 0x97F)], \"Beng\": [(0x980, 0x9FF)],\n                 \"Guru\": [(0xA00, 0xA7F)], \"Gujr\": [(0xA80, 0xAFF)], \"Orya\": [(0xB00, 0xB7F)],\n                 \"Taml\": [(0xB80, 0xBFF)], \"Telu\": [(0xC00, 0xC7F)], \"Knda\": [(0xC80, 0xCFF)],\n                 \"Mlym\": [(0xD00, 0xD7F)],\n                 \"Arab\": [(0x600, 0x6FF), (0x750, 0x77F), (0x8A0, 0x8FF), (0xFB50, 0xFDFF), (0xFE70, 0xFEFF)]}\n"
+    }
+   ]
+  },
+  {
+   "turn": 5,
+   "finish": "tool_calls",
+   "reply": "",
+   "raw_message": "{\"role\": \"assistant\", \"content\": \"\", \"reasoning_content\": \"Wait — I need to check the other ranges too. The task says \\\"fix it without breaking the other scripts.\\\" Maybe other ranges are also wrong. Let me check Unicode ranges:\\n\\n- Devanagari: U+0900–U+097F ✓ (I fixed)\\n- Bengali: U+0980–U+09FF ✓\\n- Gurmukhi: U+0A00–U+0A7F ✓\\n- Gujarati: U+0A80–U+0AFF ✓\\n- Oriya: U+0B00–U+0B7F ✓\\n- Tamil: U+0B80–U+0BFF ✓\\n- Telugu: U+0C00–U+0C7F ✓\\n- Kannada: U+0C80–U+0CFF ✓\\n- Malayalam: U+0D00–U+0D7F ✓\\n- Arabic: U+0600–U+06FF, U+0750–U+077F, U+08A0–U+08FF, U+FB50–U+FDFF, U+FE70–U+FEFF ✓\\n\\nAlso maybe need combining marks? The task says \\\"Find the cause and fix it without breaking the other scripts.\\\" Perhaps only Deva was wrong. But maybe there are other subtle bugs: e.g., main_script counts a character in multiple scripts if ranges overlap. Deva and Beng both had (0x980, 0x9FF) — overlap. After fix, no overlap.\\n\\nBut wait — maybe there are more subtle issues: e.g., Devanagari includes U+A8E0? No. Let me check whether the script detector should handle other scripts like Tamil etc. The task only asks about Hindi. Let me test all scripts.\", \"tool_calls\": [{\"type\": \"function\", \"function\": {\"name\": \"bash\", \"arguments\": \"{\\\"command\\\":\\\"python3 -c \\\\\\\"\\\\nimport sys; sys.path.insert(0, 'harness')\\\\nimport summarise\\\\ntests = [('नमस्ते दुनिया','Deva'),('বাংলা','Beng'),('ਪੰਜਾਬੀ','Guru'),('ગુજરાતી','Gujr'),('ଓଡ଼ିଆ','Orya'),('தமிழ்','Taml'),('తెలుగు','Telu'),('ಕನ್ನಡ','Knda'),('മലയാളം','Mlym'),('العربية','Arab'),('Hello','Latn')]\\\\nfor t, exp in tests:\\\\n    got = summarise.main_script(t)\\\\n    print(repr(t), '->', got, 'OK' if got==exp else 'MISMATCH exp '+exp)\\\\n\\\\\\\"\\\"}\"}, \"id\": \"wela5cTofxDUCOL8CBlZV1XcXhNDDHMF\"}]}",
+   "commands": [
+    {
+     "command": "python3 -c \"\nimport sys; sys.path.insert(0, 'harness')\nimport summarise\ntests = [('नमस्ते दुनिया','Deva'),('বাংলা','Beng'),('ਪੰਜਾਬੀ','Guru'),('ગુજરાતી','Gujr'),('ଓଡ଼ିଆ','Orya'),('தமிழ்','Taml'),('తెలుగు','Telu'),('ಕನ್ನಡ','Knda'),('മലയാളം','Mlym'),('العربية','Arab'),('Hello','Latn')]\nfor t, exp in tests:\n    got = summarise.main_script(t)\n    print(repr(t), '->', got, 'OK' if got==exp else 'MISMATCH exp '+exp)\n\"",
+     "output": "'नमस्ते दुनिया' -> Deva OK\n'বাংলা' -> Beng OK\n'ਪੰਜਾਬੀ' -> Guru OK\n'ગુજરાતી' -> Gujr OK\n'ଓଡ଼ିଆ' -> Orya OK\n'தமிழ்' -> Taml OK\n'తెలుగు' -> Telu OK\n'ಕನ್ನಡ' -> Knda OK\n'മലയാളം' -> Mlym OK\n'العربية' -> Arab OK\n'Hello' -> Latn OK\n"
+    }
+   ]
+  },
+  {
+   "turn": 6,
+   "finish": "stop",
+   "reply": "TASK_DONE",
+   "raw_message": "{\"role\": \"assistant\", \"content\": \"TASK_DONE\", \"reasoning_content\": \"Check other ranges for correctness. Devanagari is U+0900–U+097F. Bengali U+0980–U+09FF. Gurmukhi U+0A00–U+0A7F. Gujarati U+0A80–U+0AFF. Oriya U+0B00–U+0B7F. Tamil U+0B80–U+0BFF. Telugu U+0C00–U+0C7F. Kannada U+0C80–U+0CFF. Malayalam U+0D00–U+0D7F. Arabic ranges fine. Latn fine. Done.\"}"
+  }
+ ]
+}

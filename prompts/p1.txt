@@ -1,0 +1,1 @@
+An Ajrak block printer prints a border along a cloth that is 6 metres long. Each block impression is 15 cm long, and the impressions sit end to end with no gaps. The motifs repeat in this order: star, leaf, star, star, leaf. The first impression is a star. How many leaf impressions are on the full border? End your reply with a line "ANSWER: <number>".

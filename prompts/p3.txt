@@ -1,0 +1,1 @@
+An Ajrak cloth has 7 rows of medallions. Row 1 has 12 medallions. Each next row has 3 fewer medallions than the row before it, but any row that would have fewer than 4 medallions gets exactly 4 instead. How many medallions are on the cloth in total? End your reply with a line "ANSWER: <number>".
